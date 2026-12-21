@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">macOS tools</title>
+  <desc id="desc">A collection of three tools for visual work.</desc>
+  <rect width="1200" height="280" rx="24" fill="#1c3430"/>
+  <path d="M0 220 C220 140 300 300 540 200 S920 100 1200 205 V280 H0Z" fill="#284b42"/>
+  <circle cx="1050" cy="95" r="130" fill="#d7ebdb" opacity=".06"/>
+  <text x="68" y="88" fill="#a8cabb" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="600" letter-spacing="4">A SMALL COLLECTION</text>
+  <text x="68" y="158" fill="#f7f7ee" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="54" font-weight="700">macOS tools</text>
+  <text x="70" y="205" fill="#c2d6ca" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="20" letter-spacing="1">SELECT  ·  CREATE  ·  PROCESS</text>
+  <g transform="translate(858 82)" fill="none" stroke="#d7ebdb" stroke-width="2" opacity=".78">
+    <rect x="0" y="20" width="90" height="90" rx="18"/><circle cx="45" cy="65" r="21"/>
+    <rect x="100" y="0" width="90" height="90" rx="18"/><path d="M117 72l22-27 15 15 12-10 11 22z"/>
+    <rect x="200" y="20" width="90" height="90" rx="18"/><path d="M220 67h50m-12-12 12 12-12 12"/>
+  </g>
+</svg>

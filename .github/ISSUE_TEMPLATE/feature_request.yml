@@ -1,0 +1,30 @@
+name: 개선 제안
+description: 필요한 기능이나 사용성 개선을 제안해 주세요.
+title: "[제안] "
+body:
+  - type: markdown
+    attributes:
+      value: "이 이슈는 공개됩니다. 공유하고 싶지 않은 정보는 포함하지 마세요."
+  - type: dropdown
+    id: tool
+    attributes:
+      label: 도구
+      options:
+        - tool-a
+        - tool-b
+        - tool-c
+        - 공통
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 상황에서 필요한가요?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 원하는 개선 사항
+    validations:
+      required: true

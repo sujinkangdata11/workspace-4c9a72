@@ -1,0 +1,37 @@
+name: 문제 제보
+description: 도구에서 발생한 문제를 알려 주세요.
+title: "[문제] "
+body:
+  - type: markdown
+    attributes:
+      value: "이 이슈는 공개됩니다. 개인 이미지, 비공개 경로, 인증 정보는 포함하지 마세요."
+  - type: dropdown
+    id: tool
+    attributes:
+      label: 도구
+      options:
+        - tool-a
+        - tool-b
+        - tool-c
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS 버전
+      placeholder: "예: macOS 14"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 문제를 재현하는 방법
+      description: 어떤 순서로 실행했는지 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 예상한 결과와 실제 결과
+    validations:
+      required: true
