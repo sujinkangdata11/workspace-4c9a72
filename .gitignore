@@ -1,0 +1,12 @@
+# Generated files and private data
+.DS_Store
+.env
+.env.*
+*.app/
+build/
+.build/
+__pycache__/
+*.pyc
+*.onnx
+.venv/
+venv/
